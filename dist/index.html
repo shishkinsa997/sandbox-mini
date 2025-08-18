@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Mini Sandbox</title>
+    <link rel="icon" href="favicon.ico" />
+    <script type="module" crossorigin src="/sandbox-mini/assets/index-CrB-_spp.js"></script>
+    <link rel="stylesheet" crossorigin href="/sandbox-mini/assets/index-0P0dVfy-.css">
+  </head>
+  <body>
+    <header class="toolbar">
+      <label>
+        Язык:
+        <select id="language">
+          <option value="js" selected>JavaScript</option>
+          <!-- место для будущих языков -->
+        </select>
+      </label>
+
+      <div class="actions">
+        <button id="formatBtn" title="Отформатировать код (Prettier)">Формат</button>
+        <button id="runBtn">Запустить</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="editor-pane">
+        <textarea id="editor" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+      </section>
+
+      <section class="console-pane">
+        <div class="console-header">
+          <span>Консоль</span>
+          <button id="clearConsoleBtn" title="Очистить консоль">Очистить</button>
+        </div>
+        <div id="console" class="console"></div>
+      </section>
+    </main>
+
+    <iframe id="sandbox" sandbox="allow-scripts" class="sandbox" style="display:none"></iframe>
+
+  </body>
+</html>
