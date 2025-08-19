@@ -1,0 +1,10 @@
+@use '@/mixins' as *;
+
+.root {
+  @include flex-center;
+  background-color: rgb(106, 144, 193);
+}
+
+.label {
+  color: rgb(49, 49, 49);
+}
